@@ -1,0 +1,19 @@
+[project]
+name = "pdf2md"
+version = "0.3.0"
+description = "PDF 转 Markdown：表格与嵌套参数、代码、多栏竖排、原图和矢量图、LaTeX，可选扫描页及截图 OCR"
+requires-python = ">=3.10"
+dependencies = ["pymupdf>=1.27"]   # 1.27 与 2.0 上验证过；更早的版本缺 char_flags 等字段
+
+[project.optional-dependencies]
+ocr = ["rapidocr>=3.0", "onnxruntime"]   # 扫描页及显式截图识别
+
+[project.scripts]
+pdf2md = "pdf2md.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pdf2md"]

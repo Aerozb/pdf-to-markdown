@@ -1,0 +1,45 @@
+# 私有输入及转换产物
+*.pdf
+*.assets/
+output/
+*.md
+!README.md
+!AGENTS.md
+!CLAUDE.md
+
+# 本机配置、凭据和运行记录
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.bak
+*.backup
+*.tmp
+*.sqlite*
+.local/
+.tmp/
+.claude/
+.codex/
+.vscode/
+.idea/
+
+# Python 环境、缓存和构建
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+*.egg-info/
+build/
+dist/
+.DS_Store
+Thumbs.db
